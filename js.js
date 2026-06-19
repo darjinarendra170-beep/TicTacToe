@@ -50,6 +50,7 @@ const showWinner = (winner)=> {
     para.innerText = `CONGRATULATIONS THE WINNER IS ${winner}`
     massCont.classList.remove("hide");
     disableBox();
+    
 
 }
 const disableBox = ()=> {
@@ -68,6 +69,7 @@ let resetGame = ()=> {
     turnO = true;
     enableBox();
     massCont.classList.add("hide");
+    count = 0;
 
 }
 
